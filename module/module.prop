@@ -1,6 +1,6 @@
 id=onn-stock-passthrough
 name=onn. 4K Pro Stock Passthrough Menu
-version=v1.0.1
-versionCode=2
+version=v1.0.6
+versionCode=7
 author=onn-truehd contributors
-description=Enables the built-in Amlogic Passthrough control on onn. 4K Pro (SNA) URO4.260304.092.
+description=Adds Manual and sticky Amlogic Passthrough via a systemless HDMI mode hook with optional watchdog. Stock SNA or TrueHD v2.6.0. Requires a one-time ADB grant.
