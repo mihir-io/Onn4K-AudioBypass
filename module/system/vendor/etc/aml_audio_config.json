@@ -1,0 +1,6 @@
+{
+    "HDMITX_Src_Select": 3,
+    "HDMITX_Multi_CH_Src_Select": 4,
+    "Dolby_MS12_Audio_Config": "X",
+    "Passthrough_Audio_Config": 1
+}
