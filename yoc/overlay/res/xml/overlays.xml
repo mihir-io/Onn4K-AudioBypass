@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<overlay>
+    <item target="xml/advanced_sound" value="@xml/advanced_sound" />
+</overlay>

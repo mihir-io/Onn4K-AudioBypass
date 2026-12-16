@@ -1,0 +1,6 @@
+id=onn-stock-passthrough
+name=onn 4K YOC Audio Bypass
+version=v1.0.7-yoc.1
+versionCode=8
+author=onn-truehd contributors
+description=YOC URO4.260304.092 only. Passthrough, Manual and optional watchdog with stock audio or YOC native Auto v2.6.1-yoc.3. One-time picker permission required.
